@@ -20,9 +20,9 @@ Desenvolvedor full-stack em São Paulo. Hoje sou **Desenvolvedor Full-Stack Jún
 | --- | --- | --- |
 | [**Dr. Felipe Feldhaus**](https://drfelipefeldhaus.com.br/) | Site de clínica médica feito para cliente real, em produção | React · TypeScript |
 | [**AutoArts Funilaria Express**](https://autoartsfunilariaexpress.com.br/) | Site de funilaria feito para cliente real, em produção | React · TypeScript |
-| [**Leitor de QR Code**](https://github.com/Guilherme-op7/leitor-qrcode) | Leitor de QR Code com front-end e [API própria](https://github.com/Guilherme-op7/backend-leitorqrcode) | TypeScript · Node.js |
+| [**Leitor de QR Code**](https://github.com/guilhermedev-br/leitor-qrcode) | Leitor de QR Code com front-end e [API própria](https://github.com/guilhermedev-br/backend-leitorqrcode) | TypeScript · Node.js |
 | [**Gerador de QR Code**](https://qr-code-gamma-cyan.vercel.app) | Gera QR Codes personalizados direto no navegador | TypeScript |
-| [**Feira de Profissões**](https://github.com/Guilherme-op7/feira-profissoes) | Projeto web para a feira de profissões | TypeScript |
+| [**Feira de Profissões**](https://github.com/guilhermedev-br/feira-profissoes) | Projeto web para a feira de profissões | TypeScript |
 
 ### 🛠️ Stack
 
@@ -35,7 +35,23 @@ Desenvolvedor full-stack em São Paulo. Hoje sou **Desenvolvedor Full-Stack Jún
 
 ### 📊 Atividade
 
-<p>
-  <img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Guilherme-op7&show_icons=true&hide_border=true&count_private=true&bg_color=0b0f17&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8" />
-  <img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Guilherme-op7&layout=compact&hide_border=true&bg_color=0b0f17&title_color=38bdf8&text_color=94a3b8" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=guilhermedev-br&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0b0f17&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&ring_color=38bdf8" />
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=guilhermedev-br&layout=compact&hide_border=true&langs_count=8&bg_color=0b0f17&title_color=38bdf8&text_color=94a3b8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=guilhermedev-br&locale=pt_BR&hide_border=true&background=0B0F17&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&stroke=1E293B" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=guilhermedev-br&bg_color=0b0f17&color=94a3b8&line=38bdf8&point=f8fafc&area=true&area_color=38bdf8&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2030%20dias" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermedev-br/guilhermedev-br/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermedev-br/guilhermedev-br/output/github-snake.svg" />
+    <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/guilhermedev-br/guilhermedev-br/output/github-snake-dark.svg" />
+  </picture>
 </p>
