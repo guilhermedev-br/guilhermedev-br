@@ -36,8 +36,8 @@ Desenvolvedor full-stack em São Paulo. Hoje sou **Desenvolvedor Full-Stack Jún
 ### 📊 Atividade
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=guilhermedev-br&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0b0f17&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&ring_color=38bdf8" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=guilhermedev-br&layout=compact&hide_border=true&langs_count=8&bg_color=0b0f17&title_color=38bdf8&text_color=94a3b8" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=guilhermedev-br&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0b0f17&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&ring_color=38bdf8" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermedev-br&layout=compact&hide_border=true&langs_count=8&bg_color=0b0f17&title_color=38bdf8&text_color=94a3b8" />
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ Desenvolvedor full-stack em São Paulo. Hoje sou **Desenvolvedor Full-Stack Jún
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=guilhermedev-br&bg_color=0b0f17&color=94a3b8&line=38bdf8&point=f8fafc&area=true&area_color=38bdf8&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2030%20dias" />
+  <img width="100%" alt="Contribuições em 3D" src="https://raw.githubusercontent.com/guilhermedev-br/guilhermedev-br/output/profile-night-view.svg" />
 </p>
 
 <p align="center">
