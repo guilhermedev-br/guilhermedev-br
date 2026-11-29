@@ -45,10 +45,6 @@ Desenvolvedor full-stack em São Paulo. Hoje sou **Desenvolvedor Full-Stack Jún
 </p>
 
 <p align="center">
-  <img width="100%" alt="Contribuições em 3D" src="https://raw.githubusercontent.com/guilhermedev-br/guilhermedev-br/output/profile-night-view.svg" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermedev-br/guilhermedev-br/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermedev-br/guilhermedev-br/output/github-snake.svg" />
